@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_bg">#F7F8FC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="input_bg">#F9FAFB</color>
+    <color name="input_border">#D1D5DB</color>
+    <color name="option_bg">#F9FAFB</color>
+    <color name="option_border">#D6D6E7</color>
+    <color name="button_primary">#6C63FF</color>
+    <color name="button_secondary">#4F46E5</color>
+    <color name="correct_bg">#C8F7C5</color>
+    <color name="wrong_bg">#F8C4C4</color>
+</resources>
